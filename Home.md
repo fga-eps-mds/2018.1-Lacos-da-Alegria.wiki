@@ -7,4 +7,4 @@ Sejam Bem-vindos ao repositório mobile do Laços da Alegria! Esse projeto é fe
 
 
 
-## ## Equipe de Desenvolvimento
+## Equipe de Desenvolvimento
