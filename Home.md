@@ -7,4 +7,8 @@ Sejam Bem-vindos ao repositório mobile do Laços da Alegria! Esse projeto é fe
 
 
 
+
 ## Equipe de Desenvolvimento
+|Membro              |Email                                           |Github              |
+|--------------------|------------------------------------------------|--------------------|
+|João Vítor Morandi  |joao.lemos4000@gmail.com                        |joaovitorml         |
