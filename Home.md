@@ -4,6 +4,7 @@ Sejam Bem-vindos ao repositório mobile do Laços da Alegria! Esse projeto é fe
 |Membro              |Email                                           |Github              |
 |--------------------|------------------------------------------------|--------------------|
 |Julliana Almeida    |julliana.coutoalmeida@gmail.com                 |jullianaa           |
+|Cauê Mateus Oliveira|cauemateus@hotmail.com                          |caue96           |
 
 
 
