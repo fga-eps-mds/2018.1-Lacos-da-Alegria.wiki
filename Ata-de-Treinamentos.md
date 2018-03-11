@@ -203,7 +203,7 @@
 
 <table>
   <tbody><tr>
-    <th colspan="4">Git</th>
+    <th colspan="4">HTML/CSS</th>
   </tr>
  <tr>
     <th colspan="1">Instrutores:</th>
