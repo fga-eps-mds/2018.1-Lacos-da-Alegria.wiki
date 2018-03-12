@@ -4,7 +4,7 @@
 
 ## Release 1
 ### Gerência de Projeto
-* Termo de Abertura do Projeto
+* [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2018.1-Grupo5/wiki/Termo-de-Abertura-do-Projeto#13-gerente-do-projeto)
 * [Ata de Treinamentos](https://github.com/fga-gpp-mds/2018.1-Grupo5/wiki/Ata-de-Treinamentos)
 ### Desenvolvimento de Software
 
