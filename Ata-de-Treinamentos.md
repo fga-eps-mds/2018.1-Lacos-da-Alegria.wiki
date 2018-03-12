@@ -2,7 +2,7 @@
 
 |Data    |Versão|Descrição                              |Autor                   |
 |--------|------|---------------------------------------|------------------------|
-|09/03   |1.1   |Criação da Ata de Treinamentos         |Julliana Almeida        |
+|09/03   |0.1   |Criação da Ata de Treinamentos         |Julliana Almeida        |
 
 ----
 1. [Treinamento de Metodologias](#1-Treinamento-de-Metodologias)  
