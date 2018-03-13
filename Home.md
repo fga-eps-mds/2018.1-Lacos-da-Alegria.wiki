@@ -4,9 +4,9 @@ Sejam Bem-vindos ao repositório mobile do Laços da Alegria! Esse projeto é fe
 |Membro                         |Email                           |Github                                              |
 |-------------------------------|--------------------------------|----------------------------------------------------|
 |Cauê Mateus Oliveira           |cauemateus@hotmail.com          |[caue96](https://github.com/caue96)                 |
+|Julliana do Couto Almeida      |julliana.coutoalmeida@gmail.com |[jullianaa](https://github.com/Jullianaa)           |
 |Lucas Oliveira                 |lucasoliveira2306@gmail.com     |[lucaaas](https://github.com/lucaaas)               |
 |Luiz Guilherme Santos da Silva |do.guilherme@hotmail.com        |[luizguilherme5](https://github.com/luizguilherme5) |
-|Julliana do Couto Almeida      |julliana.coutoalmeida@gmail.com |[jullianaa](https://github.com/Jullianaa)           |
 
 ## Equipe de Desenvolvimento
 |Membro                         |Email                           |Github                                              |
