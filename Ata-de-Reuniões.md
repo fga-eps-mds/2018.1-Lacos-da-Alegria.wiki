@@ -2,12 +2,9 @@
 
 |Data    |Versão|Descrição                              |Autor                   |
 |--------|------|---------------------------------------|------------------------|
-|09/03   |0.1   |Criação da Ata de Treinamentos         |Julliana Almeida        |
+|14/03   |0.1   |Criação da Ata de Reuniões             |Julliana Almeida        |
+|14/03   |0.2   |Reunião 1                              |Julliana Almeida        |
 
-----
-1. [Treinamento de Metodologias](#1-Treinamento-de-Metodologias)  
-2. [Treinamento de Git](#1-Treinamento-de-Git)  
-3. [Treinamento de HTML/CSS](#1-Treinamento-de-HTML/CSS)  
 ----
 
 ## 1. Reunião 1
