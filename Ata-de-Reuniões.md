@@ -130,11 +130,10 @@
  <tr>
     <td align="center"> Lucas
     </td>
-<td align="center">  
-    </td>
+<td align="center"> 
 <td align="center"> 
     </td>
-<td align="center"> <br>
+<td align="center"><img class="emoji" title=":x:" alt=":x:" src="https://camo.githubusercontent.com/e1bb323f536f8dc1db2fba1b947113e7c27291a6/68747470733a2f2f6173736574732d63646e2e6769746875622e636f6d2f696d616765732f69636f6e732f656d6f6a692f756e69636f64652f323734632e706e67" height="20" width="20" align="absmiddle" data-canonical-src="https://assets-cdn.github.com/images/icons/emoji/unicode/274c.png"> <br>
   </td>
 </tr>
  <tr>
@@ -159,7 +158,7 @@
  </tr>
 <tr>
     <th colspan="1">Horário:</th>
-   <td colspan="3"> 9:00 - 12:00
+   <td colspan="3"> 12:00 - 14:00
   </td>
 </tr>
 <tr>
@@ -244,7 +243,7 @@
     </td>
 <td align="center"> 
     </td>
-<td align="center"> 
+<td align="center"> <img class="emoji" title=":x:" alt=":x:" src="https://camo.githubusercontent.com/e1bb323f536f8dc1db2fba1b947113e7c27291a6/68747470733a2f2f6173736574732d63646e2e6769746875622e636f6d2f696d616765732f69636f6e732f656d6f6a692f756e69636f64652f323734632e706e67" height="20" width="20" align="absmiddle" data-canonical-src="https://assets-cdn.github.com/images/icons/emoji/unicode/274c.png">
     </td>
 <td align="center"> <br>
   </td>
