@@ -1,4 +1,4 @@
-#|Data    |Versão|Descrição                              |Autor                   |
+|Data    |Versão|Descrição                              |Autor                   |
 |--------|------|---------------------------------------|------------------------|
 |14/03   |0.1   |Sprint 1                               |Lucas Oliveira          |
 
